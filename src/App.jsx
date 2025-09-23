@@ -6,7 +6,7 @@ import Footer from "./components/Footer";
 
 import { useEffect, useState } from "react";
 import Projects from "./pages/Projects";
-import SkillDisplay from "./components/SkillDIsplay";
+import SkillDisplay from "./components/SkillDisplay";
 
 function App() {
   const [bounceClass, setBounceClass] = useState("animate-bounce")
