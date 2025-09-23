@@ -1,6 +1,6 @@
 import { createBrowserRouter } from "react-router-dom";
 import App from "../App";
-import Banner from "../components/BAnner";
+import Banner from "../components/Banner";
 import Projects from "../pages/Projects";
 import AllProjects from "../pages/AllProjects";
 

@@ -1,7 +1,8 @@
 import { Outlet } from "react-router-dom";
 import "./App.css";
 import Navbar from "./components/Navbar";
-import Banner from "./components/BAnner";
+import Banner from "./components/Banner";
+import Footer from "./components/Footer";
 
 import { useEffect, useState } from "react";
 import Projects from "./pages/Projects";
@@ -22,7 +23,7 @@ function App() {
         </Outlet>
         {/* <Projects></Projects> */}
       </main>
-      <footer>Footer</footer>
+      <footer><Footer></Footer></footer>
     </>
   );
 }

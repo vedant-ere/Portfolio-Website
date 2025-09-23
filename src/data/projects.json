@@ -1,0 +1,64 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "name": "Investify",
+      "description": "Stock Trading Simulation Platform supporting 25,000+ concurrent users with real-time trading across 200+ companies",
+      "detailedDescription": "Stock Trading Simulation Platform supporting 25,000+ concurrent users with real-time trading across 200+ companies",
+      "techStack": "React, Node.js, Express, MongoDB, MySQL, Socket.IO",
+      "image": "/inProgress.png",
+      "projectLink": "#",
+      "githubLink": "#",
+      "featured": true,
+      "date": "Dec 2024"
+    },
+    {
+      "id": 2,
+      "name": "Playlist-Bridge",
+      "description": "Spotify to YouTube Playlist Converter with real-time conversion tracking and multiple export formats",
+      "detailedDescription": "Stock Trading Simulation Platform supporting 25,000+ concurrent users with real-time trading across 200+ companies",
+      "techStack": "React, Spotify API, YouTube API, Node.js",
+      "image": "/playlist-bridge.png",
+      "projectLink": "https://playlist-converter-nine.vercel.app",
+      "githubLink": "#",
+      "featured": true,
+      "date": "Jun 2025"
+    },
+    {
+      "id": 3,
+      "name": "Bookish",
+      "description": "E-commerce Bookstore Frontend with category browsing, cart functionality, and responsive design",
+      "detailedDescription": "E-commerce Bookstore Frontend with category browsing, cart functionality, and responsive design",
+      "techStack": "React, Tailwind CSS, React Router, Context API",
+      "image": "/bookish.png",
+      "projectLink": "https://bookish-tau.vercel.app",
+      "githubLink": "#",
+      "featured": true,
+      "date": "Jun 2024"
+    },
+    {
+      "id": 4,
+      "name": "Jobify",
+      "description": "A job matching platform",
+      "detailedDescription": "I developed JOBIFY, a full-stack platform built on a Node.js/Express backend with a MongoDB database, designed to transform job searching into intelligent matching. The system ingests real-time job data via web scraping and APIs from sources like LinkedIn. User-uploaded resumes are processed through a custom NLP utility to extract and standardize skills into the database. The core matching engine then performs skill similarity scoring and applies personalized preference weighting to generate tailored job recommendations for each user. Security is implemented via JWT authentication and bcrypt password hashing, while Multer middleware handles secure file uploads. This backend API efficiently serves a structured data flow—from data acquisition and processing to intelligent matching—ready to power a dynamic frontend application, creating a seamless and proactive job discovery experience.",
+      "techStack": "React, Tailwind CSS, React Router, Context API",
+      "image": "/inProgress.png",
+      "projectLink": "",
+      "githubLink": "#",
+      "featured": true,
+      "date": "Jun 2024"
+    },
+    {
+      "id": 5,
+      "name": "Widget Manager",
+      "description": "A graphical widget manager",
+      "detailedDescription": "",
+      "techStack": "React, Tailwind CSS, React Router, Context API",
+      "image": "/widgetManager.png",
+      "projectLink": "https://widget-dash-board-ocgw.vercel.app/",
+      "githubLink": "#",
+      "featured": true,
+      "date": "Jun 2024"
+    }
+  ]
+}

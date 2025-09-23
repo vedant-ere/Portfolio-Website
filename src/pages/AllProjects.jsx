@@ -2,43 +2,12 @@ import React from "react";
 import { useState } from "react";
 import impromptuImg from "../assets/impromptu.png"
 import ProjectsDisplay from "../components/ProjectsDisplay";
+import useProjects from "../hooks/userProject";
 
 const AllProjects = () => {
   const [showAll, setShowAll] = useState(true);
-
-  // Example projects array
-  const projects = [
-    {
-      image: impromptuImg,
-      techStack: "Machine Learning",
-      name: "Impromptu",
-      description: "AI Based Facial Recognition Social Media Gallery",
-    },
-    {
-      image: impromptuImg,
-      techStack: "React",
-      name: "Project Two",
-      description: "Real-Time Chat Application",
-    },
-    {
-      image: impromptuImg,
-      techStack: "Node.js",
-      name: "Project Three",
-      description: "API Service for E-Commerce",
-    },
-    {
-      image: impromptuImg,
-      techStack: "Python",
-      name: "Project Four",
-      description: "Data Analysis Platform",
-    },
-    {
-      image: impromptuImg,
-      techStack: "Flutter",
-      name: "Project Five",
-      description: "Mobile App for Finance Tracking",
-    },
-  ];
+  const {projects, loading, error} = useProjects();
+  
 
   // Show only the first three projects unless `showAll` is true
   const visibleProjects = showAll ? projects : projects.slice(0, 3);
