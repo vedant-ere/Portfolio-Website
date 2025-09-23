@@ -30,6 +30,8 @@ const AllProjects = () => {
             techStack={project.techStack}
             name={project.name}
             description={project.description}
+            projectLink={project.projectLink}  // Added this
+            githubLink={project.githubLink}    // Added this
           />
         ))}
       </div>

@@ -1,5 +1,6 @@
 import React from 'react'
-import SkillDisplay from '../components/SkillDIsplay';
+import SkillDisplay from '../components/SkillDisplay';
+import SkillsSphere from '../components/SkillsSphere'
 import { useState } from 'react';
 
 const Skills = () => {
@@ -49,7 +50,7 @@ const Skills = () => {
 
     <div className='flex'>
       <div className='w-1/2'>
-      Helllo
+     <SkillsSphere></SkillsSphere>
       </div>
 
       <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 w-1/2 gap-x-36 gap-y-16 mt-8 '>

@@ -24,8 +24,20 @@
       "featured": true,
       "date": "Jun 2025"
     },
-    {
+     {
       "id": 3,
+      "name": "Jobify",
+      "description": "Built a full-stack job-matching platform analyzing skills against 10K+ job listings using NLP algorithms",
+      "detailedDescription": "I developed JOBIFY, a full-stack platform built on a Node.js/Express backend with a MongoDB database, designed to transform job searching into intelligent matching. The system ingests real-time job data via web scraping and APIs from sources like LinkedIn. User-uploaded resumes are processed through a custom NLP utility to extract and standardize skills into the database. The core matching engine then performs skill similarity scoring and applies personalized preference weighting to generate tailored job recommendations for each user. Security is implemented via JWT authentication and bcrypt password hashing, while Multer middleware handles secure file uploads. This backend API efficiently serves a structured data flow—from data acquisition and processing to intelligent matching—ready to power a dynamic frontend application, creating a seamless and proactive job discovery experience.",
+      "techStack": "React, Tailwind CSS, React Router, Context API",
+      "image": "/inProgress.png",
+      "projectLink": "",
+      "githubLink": "#",
+      "featured": true,
+      "date": "Jun 2024"
+    },
+    {
+      "id": 4,
       "name": "Bookish",
       "description": "E-commerce Bookstore Frontend with category browsing, cart functionality, and responsive design",
       "detailedDescription": "E-commerce Bookstore Frontend with category browsing, cart functionality, and responsive design",
@@ -36,18 +48,7 @@
       "featured": true,
       "date": "Jun 2024"
     },
-    {
-      "id": 4,
-      "name": "Jobify",
-      "description": "A job matching platform",
-      "detailedDescription": "I developed JOBIFY, a full-stack platform built on a Node.js/Express backend with a MongoDB database, designed to transform job searching into intelligent matching. The system ingests real-time job data via web scraping and APIs from sources like LinkedIn. User-uploaded resumes are processed through a custom NLP utility to extract and standardize skills into the database. The core matching engine then performs skill similarity scoring and applies personalized preference weighting to generate tailored job recommendations for each user. Security is implemented via JWT authentication and bcrypt password hashing, while Multer middleware handles secure file uploads. This backend API efficiently serves a structured data flow—from data acquisition and processing to intelligent matching—ready to power a dynamic frontend application, creating a seamless and proactive job discovery experience.",
-      "techStack": "React, Tailwind CSS, React Router, Context API",
-      "image": "/inProgress.png",
-      "projectLink": "",
-      "githubLink": "#",
-      "featured": true,
-      "date": "Jun 2024"
-    },
+   
     {
       "id": 5,
       "name": "Widget Manager",

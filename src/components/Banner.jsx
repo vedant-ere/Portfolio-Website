@@ -33,7 +33,7 @@ const Banner = () => {
           </div>
 
           <div>
-            <img src="/hacker.png" className="" alt="" />
+            <img src="/myImage.png" className="" alt="" />
             
             <a
               href="/resume.pdf"

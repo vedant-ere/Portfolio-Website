@@ -1,14 +1,13 @@
-import React from "react";
-import mainLogo from "../assets/mainLogo.png";
-import { Link } from "react-router-dom";
-import { useState, useEffect } from "react";
-
-
-import { scrollToSection } from '../utils/scrollUtils';
+import { useNavigate, useLocation } from 'react-router-dom';
+import { navigateAndScroll } from '../utils/scrollUtils';
+import mainLogo from '/mainLogo.png'
 
 const Navbar = () => {
+  const navigate = useNavigate();
+  const location = useLocation();
+
   const handleNavClick = (sectionId) => {
-    scrollToSection(sectionId);
+    navigateAndScroll(sectionId, navigate);
   };
 
   return (
@@ -43,6 +42,12 @@ const Navbar = () => {
               </button>
             </li>
             <li>
+              <button onClick={() => handleNavClick('skills')}>
+                <span className="text-purple-500">#</span>
+                <span className="text-gray-400 hover:text-gray-200">skills</span>
+              </button>
+            </li>
+            <li>
               <button onClick={() => handleNavClick('contact')}>
                 <span className="text-purple-500">#</span>
                 <span className="text-gray-400 hover:text-gray-200">contact</span>
@@ -54,4 +59,5 @@ const Navbar = () => {
     </header>
   );
 };
+
 export default Navbar;

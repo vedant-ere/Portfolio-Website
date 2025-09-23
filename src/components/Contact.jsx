@@ -1,5 +1,3 @@
-import React from 'react';
-
 const Contact = () => {
   return (
     <div>
@@ -11,14 +9,24 @@ const Contact = () => {
       </div>
 
       {/* Contact Text */}
-      <div className="max-w-2xl">
+      <div className="max-w-2xl space-y-6">
         <p className="text-clrgray leading-relaxed text-lg">
           I'm open to freelance opportunities and would love to collaborate! 
-          If you have any requests or questions, feel free to reach out
+          If you have any requests or questions, feel free to reach out—I'm here to help!
         </p>
+        
+        {/* Optional: Direct contact info */}
+        <div className="mt-6 flex space-x-6">
+  <a href="mailto:your.email@gmail.com" className="text-primary hover:underline">
+    Drop me an email
+  </a>
+  <a href="https://linkedin.com/in/yourprofile" className="text-primary hover:underline">
+    Connect on LinkedIn
+  </a>
+</div>
       </div>
     </div>
   );
 };
 
-export default Contact;
+export default Contact
