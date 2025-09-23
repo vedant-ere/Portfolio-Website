@@ -21,9 +21,7 @@ const Banner = () => {
               I'm Vedant Ere <span className="text-white">Web Developer</span>{" "}
             </h1>
             <p className="mb-10">
-              I'm passionate about turning designs into reality, focusing on
-              writing clean code Let's team up and elevate the web together!
-              ✨💻 #WebDev #CodeCrafting
+              Hi, I’m a Software developer passionate about turning ideas into elegant, functional code. I love exploring new technologies, focusing on usability and performance, and building digital experiences that truly make an impact
             </p>
             
               <button onClick={() => handleNav('contact')} className="px-5 py-2 border mt-14 border-primary hover:bg-primary hover:bg-opacity-10">
