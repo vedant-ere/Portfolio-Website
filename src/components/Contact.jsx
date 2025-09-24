@@ -17,10 +17,10 @@ const Contact = () => {
         
         {/* Optional: Direct contact info */}
         <div className="mt-6 flex space-x-6">
-  <a href="mailto:your.email@gmail.com" className="text-primary hover:underline">
+  <a href="mailto:erevedant@gmail.com" className="text-primary hover:underline">
     Drop me an email
   </a>
-  <a href="https://linkedin.com/in/yourprofile" className="text-primary hover:underline">
+  <a href="https://www.linkedin.com/in/vedant-ere-1717b5251/" className="text-primary hover:underline">
     Connect on LinkedIn
   </a>
 </div>
